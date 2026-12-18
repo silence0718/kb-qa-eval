@@ -1,0 +1,8 @@
+# Python 3.12（用 pyenv 的 3.12.10，不要用 3.14）
+# 检索 + 评估 + 证据门控，无需任何 API key
+sentence-transformers>=3.0.0
+rank-bm25>=0.2.2
+numpy>=1.26
+jieba>=0.42.1
+langgraph>=0.2.0
+streamlit>=1.30

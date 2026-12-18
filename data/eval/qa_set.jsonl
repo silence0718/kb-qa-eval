@@ -1,0 +1,57 @@
+{"id": "q001", "question": "云桥客服支持接入哪些渠道？", "ground_truth_ids": ["c003"], "answerable": true}
+{"id": "q002", "question": "网页渠道怎么接入？", "ground_truth_ids": ["c018"], "answerable": true}
+{"id": "q003", "question": "微信渠道需要怎么绑定？", "ground_truth_ids": ["c019"], "answerable": true}
+{"id": "q004", "question": "飞书渠道怎么接入？", "ground_truth_ids": ["c020"], "answerable": true}
+{"id": "q005", "question": "抖音渠道怎么接入？", "ground_truth_ids": ["c021"], "answerable": true}
+{"id": "q006", "question": "智能机器人什么时候会转接人工？", "ground_truth_ids": ["c011", "c015"], "answerable": true}
+{"id": "q007", "question": "机器人知识库答案支持哪些格式？", "ground_truth_ids": ["c014"], "answerable": true}
+{"id": "q008", "question": "机器人支持多轮对话吗？", "ground_truth_ids": ["c013"], "answerable": true}
+{"id": "q009", "question": "非工作时间机器人会回复什么内容？", "ground_truth_ids": ["c017"], "answerable": true}
+{"id": "q010", "question": "知识库支持导入哪些文档格式？", "ground_truth_ids": ["c023"], "answerable": true}
+{"id": "q011", "question": "知识库支持版本管理吗？", "ground_truth_ids": ["c025"], "answerable": true}
+{"id": "q012", "question": "知识库权限怎么设置？", "ground_truth_ids": ["c027"], "answerable": true}
+{"id": "q013", "question": "数据分析看板有哪些核心指标？", "ground_truth_ids": ["c028"], "answerable": true}
+{"id": "q014", "question": "客户满意度是怎么采集的？", "ground_truth_ids": ["c029"], "answerable": true}
+{"id": "q015", "question": "报表支持定时推送吗？", "ground_truth_ids": ["c031"], "answerable": true}
+{"id": "q016", "question": "工单支持哪些状态流转？", "ground_truth_ids": ["c006"], "answerable": true}
+{"id": "q017", "question": "工单超时了会怎么样？", "ground_truth_ids": ["c007"], "answerable": true}
+{"id": "q018", "question": "工单怎么进行多人协作？", "ground_truth_ids": ["c008"], "answerable": true}
+{"id": "q019", "question": "工单能导出成什么格式？", "ground_truth_ids": ["c010"], "answerable": true}
+{"id": "q020", "question": "开放 API 返回什么格式的数据？", "ground_truth_ids": ["c033"], "answerable": true}
+{"id": "q021", "question": "API 怎么鉴权？", "ground_truth_ids": ["c034"], "answerable": true}
+{"id": "q022", "question": "Webhook 能推送哪些事件？", "ground_truth_ids": ["c036"], "answerable": true}
+{"id": "q023", "question": "免费版支持几个坐席？", "ground_truth_ids": ["c038"], "answerable": true}
+{"id": "q024", "question": "专业版每坐席每月多少钱？", "ground_truth_ids": ["c039"], "answerable": true}
+{"id": "q025", "question": "企业版和专业版有什么区别？", "ground_truth_ids": ["c039", "c040"], "answerable": true}
+{"id": "q026", "question": "按年付费有什么优惠？", "ground_truth_ids": ["c041"], "answerable": true}
+{"id": "q027", "question": "数据传输用什么加密？", "ground_truth_ids": ["c044"], "answerable": true}
+{"id": "q028", "question": "系统有哪些安全认证？", "ground_truth_ids": ["c045"], "answerable": true}
+{"id": "q029", "question": "数据默认保留多久？", "ground_truth_ids": ["c046"], "answerable": true}
+{"id": "q030", "question": "员工离职怎么交接账号？", "ground_truth_ids": ["c047"], "answerable": true}
+{"id": "q031", "question": "SSO 单点登录是哪个套餐的功能？", "ground_truth_ids": ["c048"], "answerable": true}
+{"id": "q032", "question": "系统是云端部署还是本地部署？", "ground_truth_ids": ["c043"], "answerable": true}
+{"id": "q033", "question": "云桥客服支持接入企业微信吗？", "ground_truth_ids": [], "answerable": false}
+{"id": "q034", "question": "免费版可以导出数据吗？", "ground_truth_ids": [], "answerable": false}
+{"id": "q035", "question": "有没有手机 App 客户端？", "ground_truth_ids": [], "answerable": false}
+{"id": "q036", "question": "专业版支持单点登录 SSO 吗？", "ground_truth_ids": [], "answerable": false}
+{"id": "q037", "question": "可以对接哪些 CRM 系统？", "ground_truth_ids": [], "answerable": false}
+{"id": "q038", "question": "退款政策是什么？", "ground_truth_ids": [], "answerable": false}
+{"id": "q039", "question": "支持多语言客服吗？", "ground_truth_ids": [], "answerable": false}
+{"id": "q040", "question": "有没有客户培训服务？", "ground_truth_ids": [], "answerable": false}
+{"id": "q041", "question": "客服坐席最多可以多少人同时在线？", "ground_truth_ids": [], "answerable": false}
+{"id": "q042", "question": "数据可以导出迁移到其他平台吗？", "ground_truth_ids": [], "answerable": false}
+{"id": "q043", "question": "机器人什么情况下会转接人工？", "ground_truth_ids": ["c011", "c015", "c052"], "answerable": true}
+{"id": "q044", "question": "数据分析都有哪些能力？", "ground_truth_ids": ["c028", "c031", "c056", "c057"], "answerable": true}
+{"id": "q045", "question": "工单怎么分配处理？", "ground_truth_ids": ["c050"], "answerable": true}
+{"id": "q046", "question": "满意度除了打分还能做什么？", "ground_truth_ids": ["c057"], "answerable": true}
+{"id": "q047", "question": "免费版有哪些功能限制？", "ground_truth_ids": ["c061"], "answerable": true}
+{"id": "q048", "question": "系统可以本地部署吗？", "ground_truth_ids": ["c043", "c063"], "answerable": true}
+{"id": "q049", "question": "APP 渠道怎么接入？", "ground_truth_ids": ["c053"], "answerable": true}
+{"id": "q050", "question": "知识库一次能导入多少文档？", "ground_truth_ids": ["c054"], "answerable": true}
+{"id": "q051", "question": "工单支持设置优先级吗？", "ground_truth_ids": ["c049"], "answerable": true}
+{"id": "q052", "question": "机器人支持快捷回复吗？", "ground_truth_ids": ["c051"], "answerable": true}
+{"id": "q053", "question": "数据备份是怎么做的？", "ground_truth_ids": ["c062"], "answerable": true}
+{"id": "q054", "question": "API 调用有频率限制吗？", "ground_truth_ids": ["c058"], "answerable": true}
+{"id": "q055", "question": "专业版可以免费试用吗？", "ground_truth_ids": ["c059"], "answerable": true}
+{"id": "q056", "question": "企业版适合什么规模的公司？", "ground_truth_ids": ["c060"], "answerable": true}
+{"id": "q057", "question": "产品大概多久更新一次？", "ground_truth_ids": ["c064"], "answerable": true}
